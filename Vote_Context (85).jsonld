@@ -1,0 +1,56 @@
+{
+  "@context": {
+    "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+    "hashAlgorithm": "CIP100:hashAlgorithm",
+    "body": {
+      "@id": "CIP100:body",
+      "@context": {
+        "references": {
+          "@id": "CIP100:references",
+          "@container": "@set",
+          "@context": {
+            "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+            "Other": "CIP100:OtherReference",
+            "label": "CIP100:reference-label",
+            "uri": "CIP100:reference-uri",
+            "referenceHash": {
+              "@id": "CIP100:referenceHash",
+              "@context": {
+                "hashDigest": "CIP100:hashDigest",
+                "hashAlgorithm": "CIP100:hashAlgorithm"
+              }
+            }
+          }
+        },
+        "comment": "CIP100:comment",
+        "externalUpdates": {
+          "@id": "CIP100:externalUpdates",
+          "@context": {
+            "title": "CIP100:update-title",
+            "uri": "CIP100:uri"
+          }
+        }
+      }
+    },
+    "authors": {
+      "@id": "CIP100:authors",
+      "@container": "@set",
+      "@context": {
+        "name": "http://xmlns.com/foaf/0.1/name",
+        "witness": {
+          "@id": "CIP100:witness",
+          "@context": {
+            "witnessAlgorithm": "CIP100:witnessAlgorithm",
+            "publicKey": "CIP100:publicKey",
+            "signature": "CIP100:signature"
+          }
+        }
+      }
+    }
+  },
+  "authors": [],
+  "body": {
+    "comment": "I'm voting yes in the hopes that this team delivers all that is promised for our ecosystem, Abstract Harmonic Laboratories (HLabs for short) is an R&D firm born and focused solely on the Cardano ecosystem. This proposal delivers critical infrastructure: Gerolamo enables browser-based light nodes for trustless dApps, Pebble lowers the barrier for TypeScript developers to build smart contracts, and ongoing tooling maintenance ensures ecosystem stability across hard forks. With strong governance through audited escrow and independent oversight, ₳8M for 10 FTEs over 12 months is a reasonable investment in Cardano's long-term decentralization and developer adoption. Pebble = TypeScript devs (17M+) can build Cardano smart contracts without learning functional programming Gerolamo = dApps run their own nodes instead of trusting centralized servers Tooling maintenance = devs don't get screwed by protocol upgrades Lower barriers = more devs = more dApps = better ecosystem. Simple math."
+  },
+  "hashAlgorithm": "blake2b-256"
+}
